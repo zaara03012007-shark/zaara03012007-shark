@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Zaara! 👋
 
-<!--
-**zaara03012007-shark/zaara03012007-shark** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring AI Entrepreneur | Student Digital Ambassador
+I am a B.Tech CSE student (2025-2029) focused on bridging the gap between **Artificial Intelligence** and **Scalable Business Ventures**. My goal is to leverage data-driven insights to build innovative startups that solve real-world community challenges.
 
-Here are some ideas to get you started:
+### 🎓 My 4-Year Professional Plan
+- **Year 1:** Build foundations in Python and AI ethics while serving as a Student Digital Ambassador.
+- **Year 2:** Master Version Control and start developing MVP (Minimum Viable Product) ideas for AI startups.
+- **Year 3:** Focus on AI Product Management and secure an internship in the tech-entrepreneurship space.
+- **Year 4:** Launch a capstone project that uses Generative AI to solve a specific market gap.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Let's Connect:
+- [LinkedIn](www.linkedin.com/in/zaara-parween-84a8b5372)
+- [Kaggle](https://www.kaggle.com/zaaraparween)
